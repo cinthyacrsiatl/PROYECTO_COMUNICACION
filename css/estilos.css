@@ -41,3 +41,81 @@ header{
 .menu a:hover{
     color:#BFDBFE;
 }
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 8%;
+    gap:40px;
+}
+
+.hero-texto{
+    flex:1;
+}
+
+.hero-texto h1{
+    font-size:3rem;
+    color:#1E3A8A;
+    margin-bottom:20px;
+}
+
+.hero-texto p{
+    font-size:1.1rem;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.hero-imagen{
+    flex:1;
+    text-align:center;
+}
+
+.hero-imagen img{
+    width:100%;
+    max-width:500px;
+    border-radius:15px;
+}
+.btn{
+    display:inline-block;
+    background:#2563EB;
+    color:white;
+    padding:15px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1E3A8A;
+}
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-texto h1{
+        font-size:2.2rem;
+    }
+
+}
