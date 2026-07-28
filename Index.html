@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ComunicaT: aprende comunicación efectiva y asertiva con teoría, un quiz interactivo y consejos prácticos.">
 
     <title>ComunicaT | Comunicación Asertiva y Efectiva</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
@@ -18,16 +20,23 @@
 
         <nav class="navbar">
 
-            <h2 class="logo">ComunicaT</h2>
+            <h2 class="logo">Comunica<span>T</span></h2>
 
-            <ul class="menu">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#efectiva">Comunicación Efectiva</a></li>
-                <li><a href="#asertiva">Comunicación Asertiva</a></li>
-                <li><a href="#diferencias">Diferencias</a></li>
-                <li><a href="#quiz">Quiz</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+            <ul class="menu" id="menu">
+
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#efectiva" class="nav-link">Efectiva</a></li>
+                <li><a href="#asertiva" class="nav-link">Asertiva</a></li>
+                <li><a href="#diferencias" class="nav-link">Diferencias</a></li>
+                <li><a href="#buscador" class="nav-link">Consejos</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
 
             </ul>
 
@@ -43,7 +52,15 @@
 
         <section id="inicio" class="hero">
 
-            <div class="hero-texto">
+            <div class="hero-burbujas" aria-hidden="true">
+                <span class="burbuja b1">💬</span>
+                <span class="burbuja b2">🗨️</span>
+                <span class="burbuja b3">💭</span>
+            </div>
+
+            <div class="hero-texto reveal">
+
+                <p class="eyebrow">Habilidades de comunicación</p>
 
                 <h1>Comunicación Asertiva y Efectiva</h1>
 
@@ -52,9 +69,10 @@
                     fortaleciendo tus relaciones personales, académicas y profesionales.
                 </p>
 
-                <a href="#efectiva" class="btn">
-                    Conocer más
-                </a>
+                <div class="hero-botones">
+                    <a href="#efectiva" class="btn btn-primario">Conocer más</a>
+                    <a href="#quiz" class="btn btn-secundario">Hacer el quiz</a>
+                </div>
 
                 <p class="frase">
                     "Las palabras tienen el poder de construir puentes o levantar barreras."
@@ -62,22 +80,30 @@
 
             </div>
 
-            <div class="hero-imagen">
+            <div class="hero-imagen reveal">
 
                 <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800"
-                    alt="Personas conversando">
+                    alt="Dos personas conversando de forma cercana y respetuosa">
 
             </div>
 
         </section>
 
+        <!-- Puente decorativo: conecta el hero con el contenido -->
+        <div class="puente" aria-hidden="true">
+            <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+                <path d="M0,60 C150,10 350,10 600,45 C850,80 1050,80 1200,30 L1200,80 L0,80 Z"></path>
+            </svg>
+        </div>
+
         <!-- COMUNICACIÓN EFECTIVA -->
 
         <section id="efectiva" class="informacion">
 
+            <p class="eyebrow centrado">01 · La claridad del mensaje</p>
             <h2>¿Qué es la comunicación efectiva?</h2>
 
-            <div class="card">
+            <div class="card reveal">
 
                 <p>
                     La comunicación efectiva consiste en transmitir un mensaje de manera clara,
@@ -87,14 +113,11 @@
 
                 <h3>Características</h3>
 
-                <ul>
+                <ul class="lista-check">
 
                     <li>Mensaje claro y organizado.</li>
-
                     <li>Escucha activa.</li>
-
                     <li>Retroalimentación.</li>
-
                     <li>Uso adecuado del lenguaje verbal y no verbal.</li>
 
                 </ul>
@@ -105,11 +128,12 @@
 
         <!-- COMUNICACIÓN ASERTIVA -->
 
-        <section id="asertiva" class="informacion">
+        <section id="asertiva" class="informacion informacion--alt">
 
+            <p class="eyebrow centrado">02 · El respeto al expresarte</p>
             <h2>¿Qué es la comunicación asertiva?</h2>
 
-            <div class="card">
+            <div class="card card--acento reveal">
 
                 <p>
                     La comunicación asertiva consiste en expresar pensamientos,
@@ -119,14 +143,11 @@
 
                 <h3>Características</h3>
 
-                <ul>
+                <ul class="lista-check">
 
                     <li>Respeto mutuo.</li>
-
                     <li>Empatía.</li>
-
                     <li>Seguridad al expresarse.</li>
-
                     <li>Honestidad.</li>
 
                 </ul>
@@ -139,9 +160,10 @@
 
         <section id="diferencias" class="informacion">
 
+            <p class="eyebrow centrado">03 · Comparativa</p>
             <h2>Diferencias entre la comunicación efectiva y la asertiva</h2>
 
-            <div class="card">
+            <div class="card reveal tabla-wrap">
 
                 <table>
 
@@ -161,7 +183,6 @@
                         <tr>
 
                             <td>Busca que el mensaje sea comprendido.</td>
-
                             <td>Busca expresar ideas con respeto y seguridad.</td>
 
                         </tr>
@@ -169,7 +190,6 @@
                         <tr>
 
                             <td>Se centra en el resultado de la comunicación.</td>
-
                             <td>Se centra en la forma de comunicarse.</td>
 
                         </tr>
@@ -177,7 +197,6 @@
                         <tr>
 
                             <td>Incluye escucha activa y retroalimentación.</td>
-
                             <td>Incluye empatía, respeto y honestidad.</td>
 
                         </tr>
@@ -192,45 +211,154 @@
 
         <!-- BENEFICIOS -->
 
-        <section class="informacion">
+        <section class="informacion informacion--alt">
 
+            <p class="eyebrow centrado">04 · Por qué importa</p>
             <h2>Beneficios de una buena comunicación</h2>
 
-            <div class="card">
+            <div class="beneficios-grid">
 
-                <ul>
+                <div class="beneficio reveal">
+                    <span class="beneficio-icono">🤝</span>
+                    <p>Mejora las relaciones personales.</p>
+                </div>
 
-                    <li>✔ Mejora las relaciones personales.</li>
+                <div class="beneficio reveal">
+                    <span class="beneficio-icono">🕊️</span>
+                    <p>Reduce conflictos.</p>
+                </div>
 
-                    <li>✔ Reduce conflictos.</li>
+                <div class="beneficio reveal">
+                    <span class="beneficio-icono">💪</span>
+                    <p>Aumenta la confianza.</p>
+                </div>
 
-                    <li>✔ Aumenta la confianza.</li>
+                <div class="beneficio reveal">
+                    <span class="beneficio-icono">👥</span>
+                    <p>Favorece el trabajo en equipo.</p>
+                </div>
 
-                    <li>✔ Favorece el trabajo en equipo.</li>
-
-                    <li>✔ Facilita la resolución de problemas.</li>
-
-                </ul>
+                <div class="beneficio reveal">
+                    <span class="beneficio-icono">🧩</span>
+                    <p>Facilita la resolución de problemas.</p>
+                </div>
 
             </div>
 
         </section>
 
-        <!-- Estas secciones las desarrollaremos después -->
+        <!-- BUSCADOR -->
 
-        <section id="buscador">
+        <section id="buscador" class="informacion">
+
+            <p class="eyebrow centrado">05 · Ponlo en práctica</p>
+            <h2>Buscador de Consejos</h2>
+
+            <div class="card reveal">
+
+                <div class="buscador-caja">
+                    <input type="text" id="buscar" placeholder="Escribe una palabra, por ejemplo: escuchar, tono, respeto...">
+                    <button type="button" id="limpiarBusqueda" class="btn-limpiar" aria-label="Limpiar búsqueda">✕</button>
+                </div>
+
+                <div id="listaConsejos">
+
+                    <div class="consejo">Escucha activamente antes de responder.</div>
+                    <div class="consejo">Expresa tus ideas con respeto.</div>
+                    <div class="consejo">Mantén contacto visual durante la conversación.</div>
+                    <div class="consejo">Evita interrumpir a los demás.</div>
+                    <div class="consejo">Utiliza un tono de voz adecuado.</div>
+                    <div class="consejo">Practica la empatía en cada conversación.</div>
+
+                </div>
+
+                <p id="sinResultados" class="sin-resultados oculto">
+                    No encontramos consejos con esa palabra. Intenta con otro término 🔎
+                </p>
+
+            </div>
 
         </section>
 
-        <section id="quiz">
+        <!-- QUIZ -->
+
+        <section id="quiz" class="informacion informacion--alt">
+
+            <p class="eyebrow centrado">06 · Pon a prueba lo aprendido</p>
+            <h2>Quiz de Comunicación</h2>
+
+            <div class="card card--acento reveal quiz-caja">
+
+                <div class="quiz-barra">
+                    <div class="quiz-barra-progreso" id="quizProgreso"></div>
+                </div>
+
+                <p class="quiz-contador"><span id="quizActual">1</span> de <span id="quizTotal">5</span></p>
+
+                <div id="quizContenedor"></div>
+
+                <div class="quiz-navegacion">
+                    <button id="quizAnterior" class="btn btn-secundario" disabled>Anterior</button>
+                    <button id="quizSiguiente" class="btn btn-primario">Siguiente</button>
+                </div>
+
+                <div id="quizResultado" class="quiz-resultado oculto">
+
+                    <h3 id="quizResultadoTitulo"></h3>
+                    <p id="quizResultadoTexto"></p>
+                    <button id="quizReiniciar" class="btn btn-primario">Intentar de nuevo</button>
+
+                </div>
+
+            </div>
 
         </section>
 
-        <section id="contacto">
+        <!-- CONTACTO -->
+
+        <section id="contacto" class="informacion">
+
+            <p class="eyebrow centrado">07 · Hablemos</p>
+            <h2>Contáctanos</h2>
+
+            <div class="card reveal contacto-caja">
+
+                <form id="formularioContacto" novalidate>
+
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+                        <span class="error" id="errorNombre"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com">
+                        <span class="error" id="errorEmail"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué piensas o qué te gustaría aprender..."></textarea>
+                        <span class="error" id="errorMensaje"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primario">Enviar mensaje</button>
+
+                    <p id="contactoConfirmacion" class="contacto-confirmacion oculto">
+                        ¡Gracias! Tu mensaje fue recibido correctamente. ✅
+                    </p>
+
+                </form>
+
+            </div>
 
         </section>
 
     </main>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button id="volverArriba" class="volver-arriba" aria-label="Volver arriba">↑</button>
 
     <!-- FOOTER -->
 
