@@ -88,4 +88,4 @@ python -m http.server 5500
 ---
 
 ## Autor
-Cinthya Cristal Calderón Campos
+Cinthya Cristal Calderón Campos.
